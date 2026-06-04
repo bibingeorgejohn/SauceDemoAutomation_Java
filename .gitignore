@@ -1,0 +1,19 @@
+# Build directory
+target/
+
+# IDE configurations
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Test reports and screenshots
+reports/
+screenshots/
+*.log
